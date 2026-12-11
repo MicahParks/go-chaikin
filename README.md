@@ -1,6 +1,6 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/MicahParks/go-chaikin.svg)](https://pkg.go.dev/github.com/MicahParks/go-chaikin) [![Go Report Card](https://goreportcard.com/badge/github.com/MicahParks/go-chaikin)](https://goreportcard.com/report/github.com/MicahParks/go-chaikin)
 # go-chaikin
-The Chaikin Oscillator technical analysis algorithm implemented in Golang.
+The Chaikin Oscillator algorithm implemented in Golang.
 
 ```go
 import "github.com/MicahParks/go-chaikin"
@@ -108,8 +108,8 @@ PASS
 ok      github.com/MicahParks/go-chaikin        0.004s
 ```
 
-# Other Technical Algorithms
-Looking for some other technical analysis algorithms? Here are some other ones I've implemented:
+# Other Algorithms
+So called "technical analysis" algorithms don't predict markets well. Anyways, here are some other ones I've implemented:
 * Accumulation/Distribution (A/D): [go-ad](https://github.com/MicahParks/go-ad)
 * Chaikin: [go-chaikin](https://github.com/MicahParks/go-chaikin)
 * Moving Average Convergence Divergence (MACD), Exponential Moving Average (EMA), Simple Moving Average (SMA):
